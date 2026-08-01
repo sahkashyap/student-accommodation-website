@@ -1,4 +1,4 @@
-<?php
+<?php               #StudentPG123 password
 /**
  * Database connection file using PDO.
  * Update the constants below to match your local / hosting environment.
