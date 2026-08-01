@@ -1,0 +1,122 @@
+/* ==========================================================
+   PG Finder — Custom Styles
+   Palette: Deep Teal + Soft Blue (calming, student-friendly)
+   ========================================================== */
+
+:root {
+  --primary: #0f6674;
+  --primary-dark: #0a4d57;
+  --accent: #3fb8af;
+  --bg-light: #f4f9fa;
+}
+
+body {
+  background-color: var(--bg-light);
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+/* Navbar */
+.custom-navbar {
+  background-color: var(--primary-dark);
+}
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  padding: 60px 0 50px 0;
+}
+
+/* Filter bar */
+.filter-bar {
+  background-color: #ffffff;
+}
+
+/* Property cards */
+.property-card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: #fff;
+  height: 100%;
+}
+
+.property-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(15, 102, 116, 0.18);
+}
+
+.property-card img {
+  height: 190px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.property-card .card-body {
+  padding: 16px;
+}
+
+.badge-gender {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.price-tag {
+  color: var(--primary-dark);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.rating-badge {
+  background-color: #ffc107;
+  color: #212529;
+  font-weight: 600;
+}
+
+/* Shortlist button state */
+.btn-shortlist.active {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: #fff;
+}
+
+/* Auth pages */
+.auth-wrapper {
+  min-height: 70vh;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 14px;
+}
+
+/* Footer */
+.custom-footer {
+  background-color: var(--primary-dark);
+}
+
+/* Skeleton loader for cards while AJAX loads */
+.skeleton-card {
+  background: #e0e0e0;
+  border-radius: 14px;
+  height: 320px;
+  animation: pulse 1.4s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+/* Amenity pill */
+.amenity-pill {
+  background: #e6f3f3;
+  color: var(--primary-dark);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  display: inline-block;
+  margin: 4px 6px 4px 0;
+}

@@ -1,0 +1,11 @@
+# Node / React
+react-app/node_modules/
+react-app/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.log
